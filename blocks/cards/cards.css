@@ -8,8 +8,8 @@
 }
 
 .cards > ul > li {
-  border: 1px solid #dadada;
-  background-color: var(--background-color);
+  border: 1px solid #172c8a;
+  background-color: red;
 }
 
 .cards .cards-card-body {
